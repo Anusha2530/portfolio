@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css">
+  </head>
+<body>
+
+  <!-- FLOATING WHATSAPP -->
+  <a class="whatsapp-float"
+     href="https://wa.me/919963809750?text=Hi!%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect."
+     target="_blank">
+    <i class="fab fa-whatsapp"></i>
+    <span class="tooltip">Chat on WhatsApp</span>
+  </a>
+
+  <!-- NAVBAR -->
+   <header>
+  <nav>
+    <div class="logo">&lt;Anusha/&gt;</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+  </nav>
+</header>
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-tag">👋 Available for Work</div>
+      <h1>Hi, I'm <span>Anusha</span><br/>Frontend Developer</h1>
+      <p>I build clean, responsive websites and love turning ideas into beautiful digital experiences.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="https://wa.me/919963809750?text=Hi!%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect."
+           target="_blank" class="btn btn-whatsapp">
+          <i class="fab fa-whatsapp"></i> WhatsApp Me
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="section-line"></div>
+    <div class="about-grid">
+      <div class="about-avatar">🧑‍💻</div>
+      <div class="about-text">
+        <p>I'm a passionate frontend developer from AndhraPradesh, India. I enjoy crafting clean, user-friendly web experiences with attention to detail.</p>
+        <p>When I'm not coding, I love exploring new technologies, reading about design, and working on personal projects.</p>
+        <div class="about-info">
+          <span><strong>Location:</strong> Andhra pradesh, India</span>
+          <span><strong>Education:</strong> B.Tech Computer Science</span>
+          <span><strong>WhatsApp:</strong> +91 99638 09750</span>
+          <span><strong>Status:</strong> Open to opportunities</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="section-line"></div>
+    <div class="skills-grid">
+      <div class="skill-card"><i class="fab fa-html5 html-icon"></i><p>HTML5</p></div>
+      <div class="skill-card"><i class="fab fa-css3-alt css-icon"></i><p>CSS3</p></div>
+      <div class="skill-card"><i class="fab fa-js js-icon"></i><p>JavaScript</p></div>
+      <div class="skill-card"><i class="fab fa-react react-icon"></i><p>React</p></div>
+      <div class="skill-card"><i class="fab fa-git-alt git-icon"></i><p>Git</p></div>
+      <div class="skill-card"><i class="fab fa-figma figma-icon"></i><p>Figma</p></div>
+    </div>
+  </section>
+   <section>
+  <h2 class="section-title">Education Details</h2>
+
+  <div class="section-line"></div>
+
+  <table border="1" cellpadding="10" cellspacing="0"
+  style="width:100%; color:white; border-collapse:collapse; text-align:center;">
+
+    <thead>
+      <tr>
+        <th style="color:red; font-size: 20px;">Course</th>
+        <th style="color: red; font-size: 20px;">College</th>
+        <th style="color: red; font-size: 20px;">Year</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>B.Tech</td>
+        <td>Madanapalli institue of technology and science</td>
+        <td>2028</td>
+      </tr>
+
+      <tr>
+        <td>Intermediate</td>
+        <td>sri siddhartha junior college</td>
+        <td>2024</td>
+      </tr>
+      <tr>
+        <td>SSC</td>
+        <td>Master Minds High School</td>
+        <td>2022</td>
+      </tr>
+    </tbody>
+
+    <tfoot>
+      <tr>
+        <td colspan="3">End of Education Details</td>
+      </tr>
+    </tfoot>
+
+  </table>
+</section>
+<section>
+  <h2 class="section-title">Multimedia</h2>
+  <div class="section-line"></div>
+
+  <!-- AUDIO -->
+  <audio controls>
+    <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+  </audio>
+
+  <br><br>
+
+  <!-- VIDEO -->
+  <video width="320" controls>
+    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+  </video>
+
+  <br><br>
+</section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="section-line"></div>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-icon"><i class="fas fa-store"></i></div>
+        <h3>E-Commerce UI</h3>
+        <p>A fully responsive product listing page with cart functionality built using HTML, CSS and JavaScript.</p>
+        <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+        <div class="project-links">
+          <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          <a href="#"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-icon"><i class="fas fa-cloud-sun"></i></div>
+        <h3>Weather App</h3>
+        <p>A weather application that fetches real-time data using the OpenWeather API and displays it beautifully.</p>
+        <div class="project-tags"><span class="tag">JavaScript</span><span class="tag">API</span><span class="tag">CSS</span></div>
+        <div class="project-links">
+          <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          <a href="#"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-icon"><i class="fas fa-tasks"></i></div>
+        <h3>Task Manager</h3>
+        <p>A simple and elegant to-do list app with local storage support so tasks persist on page refresh.</p>
+        <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+        <div class="project-links">
+          <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          <a href="#"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="section-line"></div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>Have a project in mind or just want to say hello? The easiest way to reach me is directly on WhatsApp — I usually reply within minutes!</p>
+        <div class="contact-links">
+          <a href="https://wa.me/919963809750?text=Hi!%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect."
+             target="_blank" class="contact-link wa">
+            <i class="fab fa-whatsapp"></i> +91 99638 09750
+          </a>
+          <a href="https://github.com/" class="contact-link" target="_blank"><i class="fab fa-github"></i>https://www.linkedin.com/in/anusha-thugu-20052632b</a>
+          <a href="https://linkedin.com/" class="contact-link" target="_blank"><i class="fab fa-linkedin"></i>https://github.com/Anusha2530</a>
+          <a href="#" class="contact-link"><i class="fas fa-map-marker-alt"></i> Andhra Pradesh, India</a>
+        </div>
+      </div>
+      <form action="contact.php" method="POST" class="whatsapp-box">
+
+  <h3 style="color:white;">Send Me a Message</h3>
+
+  <input type="text" name="user_name" placeholder="Your Name" required 
+  style="padding:10px; width:100%; border-radius:6px; border:none; margin-bottom:10px; background:#0f0f1a; color:white;">
+
+  <input type="email" name="user_email" placeholder="Your Email" required 
+  style="padding:10px; width:100%; border-radius:6px; border:none; margin-bottom:10px; background:#0f0f1a; color:white;">
+
+  <select style="padding:10px; width:100%; margin-bottom:10px;">
+  <option>Select Service</option>
+  <option>Web Design</option>
+  <option>Frontend Development</option>
+   <option>FullStack web Development</option>
+   <option>FullStack app Development</option>
+</select>
+
+<div style="color:white; margin-bottom:10px;">
+  <label>
+    <input type="radio" name="gender"> Male
+  </label>
+
+  <label style="margin-left:10px;">
+    <input type="radio" name="gender"> Female
+  </label>
+</div>
+
+<div style="color:white; margin-bottom:10px;">
+  <label>
+    <input type="checkbox"> Accept Terms & Conditions
+  </label>
+</div>
+
+  <textarea name="message" placeholder="Your Message" required 
+  style="padding:10px; width:100%; border-radius:6px; border:none; margin-bottom:10px; background:#0f0f1a; color:white;"></textarea>
+
+  <button type="submit" class="btn btn-primary">Send Message</button>
+
+  <p id="status" style="margin-top:10px; color:white;"></p>
+
+</form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Made with ❤️ by <strong>Anusha</strong> &mdash; &copy; 2026</p>
+  </footer>
+  <script src=""script.js"></script>
+</body>
+</html>
